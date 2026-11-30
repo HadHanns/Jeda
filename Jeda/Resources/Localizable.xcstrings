@@ -1,0 +1,516 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "common.cancel" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cancel" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Batal" } }
+      }
+    },
+    "brief.date_range" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Date Range" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Rentang Tanggal" } }
+      }
+    },
+    "brief.end_date" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "To" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Sampai" } }
+      }
+    },
+    "brief.no_tracked_meds" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No tracked medications." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Belum ada obat yang dilacak." } }
+      }
+    },
+    "brief.preview_header" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Brief Preview" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pratinjau Brief" } }
+      }
+    },
+    "brief.share_pdf" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Share PDF Brief" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Bagikan Brief PDF" } }
+      }
+    },
+    "brief.start_date" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "From" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Dari" } }
+      }
+    },
+    "brief.summary_counts" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Records in Range" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Jumlah Catatan" } }
+      }
+    },
+    "brief.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Jeda — Personal Log Summary" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Jeda — Ringkasan Catatan Pribadi" } }
+      }
+    },
+    "brief.tracked_meds" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Tracked Medications" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Obat yang Dilacak" } }
+      }
+    },
+    "common.coming_soon" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Available in next milestone" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Tersedia pada tahap berikutnya" } }
+      }
+    },
+    "common.delete" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hapus" } }
+      }
+    },
+    "common.save" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Save" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Simpan" } }
+      }
+    },
+    "disclaimer.accept" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "I understand" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Saya mengerti" } }
+      }
+    },
+    "disclaimer.body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Jeda is a personal log to help you talk with your doctor. Jeda does not diagnose and does not suggest medication changes. Do not change your medication time or dose without talking to your doctor." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Jeda adalah catatan pribadi untuk membantu Anda berdiskusi dengan dokter. Jeda tidak mendiagnosis dan tidak menyarankan perubahan obat. Jangan mengubah jam atau dosis obat tanpa bicara dengan dokter Anda." } }
+      }
+    },
+    "disclaimer.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Personal Medication Log" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Catatan Obat Pribadi" } }
+      }
+    },
+    "dose.empty_today" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No doses recorded today yet." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Belum ada dosis tercatat hari ini." } }
+      }
+    },
+    "dose.sheet.add_new_med" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Add a new medication" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Tambah obat baru" } }
+      }
+    },
+    "dose.sheet.medication" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Medication" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Obat" } }
+      }
+    },
+    "dose.sheet.new_med_name" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "New medication name" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Nama obat baru" } }
+      }
+    },
+    "dose.sheet.taken_at" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Time taken" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Waktu minum" } }
+      }
+    },
+    "dose.sheet.title_add" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Record Dose" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Catat Dosis" } }
+      }
+    },
+    "dose.sheet.title_edit" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Edit Dose" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Ubah Dosis" } }
+      }
+    },
+    "dose.source.health" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Apple Health" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Apple Health" } }
+      }
+    },
+    "dose.source.manual" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Manual" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Manual" } }
+      }
+    },
+    "dose.status.skipped" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Skipped" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Dilewati" } }
+      }
+    },
+    "dose.today_header" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Today's Doses" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Dosis Hari Ini" } }
+      }
+    },
+    "dose.took_button" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "I took my medication" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Sudah minum obat" } }
+      }
+    },
+    "dose.unknown_med" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Medication" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Obat" } }
+      }
+    },
+    "health.manage_medications" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Choose Apple Health Medications" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pilih Obat di Apple Health" } }
+      }
+    },
+    "health.manual_fallback" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Apple Health access is off. You can still log doses manually with the button below." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Akses Apple Health nonaktif. Anda tetap bisa mencatat dosis secara manual lewat tombol di bawah." } }
+      }
+    },
+    "health.prompt.body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Read your medication schedule and logged doses automatically, or skip and log doses manually." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Baca daftar obat dan jam minum otomatis dari Apple Health, atau lewati dan catat manual." } }
+      }
+    },
+    "health.prompt.connect" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Connect Apple Health" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hubungkan Apple Health" } }
+      }
+    },
+    "health.prompt.skip" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Skip for now" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Lewati dulu" } }
+      }
+    },
+    "health.prompt.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Connect Apple Health" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hubungkan Apple Health" } }
+      }
+    },
+    "notification.checkin.body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Tap and hold to log your state without opening Jeda." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Tekan lama untuk mencatat kondisi tanpa membuka Jeda." } }
+      }
+    },
+    "notification.checkin.title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "How are you feeling now?" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Bagaimana kondisi Anda sekarang?" } }
+      }
+    },
+    "settings.about.privacy" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "All records stay on this iPhone." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Semua catatan tersimpan hanya di iPhone ini." } }
+      }
+    },
+    "settings.about.section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "About & Disclaimer" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Tentang & Penafian" } }
+      }
+    },
+    "settings.data.delete_all" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete All Data" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hapus Semua Data" } }
+      }
+    },
+    "settings.data.delete_step1_body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This will remove all medications, doses, check-ins, and scheduled reminders on this iPhone." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Ini akan menghapus seluruh obat, dosis, catatan kondisi, dan pengingat terjadwal di iPhone ini." } }
+      }
+    },
+    "settings.data.delete_step1_continue" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Continue" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Lanjutkan" } }
+      }
+    },
+    "settings.data.delete_step1_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete all records?" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hapus semua catatan?" } }
+      }
+    },
+    "settings.data.delete_step2_body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "This action cannot be undone." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Tindakan ini tidak dapat dibatalkan." } }
+      }
+    },
+    "settings.data.delete_step2_confirm" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Delete Everything" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hapus Semuanya" } }
+      }
+    },
+    "settings.data.delete_step2_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Confirm deletion" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Konfirmasi penghapusan" } }
+      }
+    },
+    "settings.data.export_csv" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Export CSV" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Ekspor CSV" } }
+      }
+    },
+    "settings.data.section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Data" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Data" } }
+      }
+    },
+    "settings.language.en" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "English" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Inggris" } }
+      }
+    },
+    "settings.language.id" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Indonesian" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Indonesia" } }
+      }
+    },
+    "settings.language.picker" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "App language" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Bahasa aplikasi" } }
+      }
+    },
+    "settings.language.section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Bahasa" } }
+      }
+    },
+    "settings.language.system" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "System" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Ikuti sistem" } }
+      }
+    },
+    "settings.medications.empty" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No medications yet." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Belum ada obat." } }
+      }
+    },
+    "settings.medications.section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Medications" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Obat yang Dilacak" } }
+      }
+    },
+    "settings.reminders.enabled" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Check-in reminders" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pengingat label" } }
+      }
+    },
+    "settings.reminders.max_per_day" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Daily limit" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Batas harian" } }
+      }
+    },
+    "settings.reminders.offset_minutes" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Remind after dose" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Jeda setelah dosis" } }
+      }
+    },
+    "settings.reminders.quiet_end" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Quiet hours end" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Jam tenang selesai" } }
+      }
+    },
+    "settings.reminders.quiet_start" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Quiet hours start" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Jam tenang mulai" } }
+      }
+    },
+    "settings.reminders.section" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Reminders" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pengingat" } }
+      }
+    },
+    "state.dyskinesia" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Extra Movement" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Gerak berlebih" } }
+      }
+    },
+    "state.empty_today" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No check-ins recorded today yet." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Belum ada catatan kondisi hari ini." } }
+      }
+    },
+    "state.off" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Stiff / Slow" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Kaku/lambat" } }
+      }
+    },
+    "state.on" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Smooth" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Lancar" } }
+      }
+    },
+    "state.recorded" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Recorded" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Tercatat" } }
+      }
+    },
+    "state.section_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "How are you feeling right now?" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Bagaimana kondisi Anda sekarang?" } }
+      }
+    },
+    "state.today_header" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Today's Check-ins" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Catatan Kondisi Hari Ini" } }
+      }
+    },
+    "state.undo" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Undo" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Urungkan" } }
+      }
+    },
+    "stats.insufficient_data" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Not enough data yet" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Data belum cukup" } }
+      }
+    },
+    "tab.brief" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Brief" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Brief" } }
+      }
+    },
+    "tab.settings" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Settings" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pengaturan" } }
+      }
+    },
+    "tab.timeline" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Timeline" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Linimasa" } }
+      }
+    },
+    "tab.today" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Today" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hari Ini" } }
+      }
+    },
+    "timeline.bucket.afternoon" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Afternoon (15:00–19:00)" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Sore (15.00–19.00)" } }
+      }
+    },
+    "timeline.bucket.evening" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Evening (19:00–05:00)" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Malam (19.00–05.00)" } }
+      }
+    },
+    "timeline.bucket.midday" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Midday (10:00–15:00)" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Siang (10.00–15.00)" } }
+      }
+    },
+    "timeline.bucket.morning" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Morning (05:00–10:00)" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pagi (05.00–10.00)" } }
+      }
+    },
+    "timeline.empty_body" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Doses and check-ins recorded on this day will appear here." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Dosis dan catatan kondisi pada hari ini akan tampil di sini." } }
+      }
+    },
+    "timeline.empty_title" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "No records for this day" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Belum ada catatan pada hari ini" } }
+      }
+    },
+    "timeline.legend.dose" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Dose" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Dosis" } }
+      }
+    },
+    "timeline.next_day" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Next day" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hari berikutnya" } }
+      }
+    },
+    "timeline.prev_day" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Previous day" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Hari sebelumnya" } }
+      }
+    },
+    "timeline.stats.footnote" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Median minutes from dose to first stiff/slow check-in after feeling smooth. Requires at least 3 windows." } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Median menit dari dosis ke catatan kaku/lambat pertama setelah kondisi lancar. Minimal 3 jendela data." } }
+      }
+    },
+    "timeline.stats.header" : {
+      "localizations" : {
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Typical Stiff/Slow Onset" } },
+        "id" : { "stringUnit" : { "state" : "translated", "value" : "Pola Awal Kaku/Lambat" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

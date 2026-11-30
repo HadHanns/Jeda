@@ -1,43 +1,69 @@
-//
-//  JedaUITests.swift
-//  JedaUITests
-//
-//  Created by Haddad Hannan Siregar S.Kom. on 30/11/26.
-//
-
 import XCTest
 
 final class JedaUITests: XCTestCase {
-
     override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
-
-        // In UI tests it is usually best to stop immediately when a failure occurs.
         continueAfterFailure = false
-
-        // In UI tests it’s important to set the initial state - such as interface orientation - required for your tests before they run. The setUp method is a good place to do this.
-    }
-
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
     }
 
     @MainActor
-    func testExample() throws {
-        // UI tests must launch the application that they test.
+    func testOnboardingAcceptanceAndSettingsAccess() throws {
         let app = XCUIApplication()
+        app.launchArguments = ["-uitesting"]
         app.launch()
 
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-        // XCUIAutomation Documentation
-        // https://developer.apple.com/documentation/xcuiautomation
-    }
+        let acceptButton = app.buttons["onboarding.acceptButton"]
+        XCTAssertTrue(acceptButton.waitForExistence(timeout: 5))
+        XCTAssertFalse(app.tabBars.firstMatch.exists)
 
-    @MainActor
-    func testLaunchPerformance() throws {
-        // This measures how long it takes to launch your application.
-        measure(metrics: [XCTApplicationLaunchMetric()]) {
-            XCUIApplication().launch()
+        acceptButton.tap()
+
+        XCTAssertTrue(app.tabBars.firstMatch.waitForExistence(timeout: 5))
+
+        let skipHealthButton = app.buttons["today.skipHealthButton"]
+        if skipHealthButton.waitForExistence(timeout: 2) {
+            skipHealthButton.tap()
         }
+
+        let tookMedButton = app.buttons["today.tookMedicationButton"]
+        XCTAssertTrue(tookMedButton.waitForExistence(timeout: 5))
+        tookMedButton.tap()
+
+        let nameField = app.textFields["doseSheet.newMedField"]
+        XCTAssertTrue(nameField.waitForExistence(timeout: 5))
+        nameField.tap()
+        nameField.typeText("Levodopa")
+
+        app.buttons["doseSheet.saveButton"].tap()
+        XCTAssertTrue(app.staticTexts["Levodopa"].waitForExistence(timeout: 5))
+
+        let offButton = app.buttons["today.labelOffButton"]
+        XCTAssertTrue(offButton.waitForExistence(timeout: 5))
+        offButton.tap()
+
+        XCTAssertTrue(app.buttons["today.undoLabelButton"].waitForExistence(timeout: 3))
+        app.buttons["today.undoLabelButton"].tap()
+
+        app.buttons["today.labelOnButton"].tap()
+        XCTAssertTrue(app.buttons["today.undoLabelButton"].waitForExistence(timeout: 3))
+
+        let timelineTab = app.tabBars.buttons.element(boundBy: 1)
+        XCTAssertTrue(timelineTab.exists)
+        timelineTab.tap()
+
+        XCTAssertTrue(app.otherElements["timeline.chart"].waitForExistence(timeout: 5))
+        app.buttons["timeline.prevDayButton"].tap()
+        XCTAssertFalse(app.otherElements["timeline.chart"].exists)
+        XCTAssertTrue(app.staticTexts["No records for this day"].waitForExistence(timeout: 5))
+
+        let briefTab = app.tabBars.buttons.element(boundBy: 2)
+        XCTAssertTrue(briefTab.exists)
+        briefTab.tap()
+        XCTAssertTrue(app.buttons["brief.sharePDFButton"].waitForExistence(timeout: 5))
+
+        let settingsTab = app.tabBars.buttons.element(boundBy: 3)
+        XCTAssertTrue(settingsTab.exists)
+        settingsTab.tap()
+
+        XCTAssertTrue(app.switches["settings.remindersToggle"].waitForExistence(timeout: 5))
     }
 }
